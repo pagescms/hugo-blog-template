@@ -24,10 +24,10 @@ Open [localhost:1313](http://localhost:1313/). Pull the latest commit after savi
 - [`content/posts/`](content/posts/) contains the posts and their YAML front matter.
 - [`static/uploads/`](static/uploads/) stores images. Select a cover in the editor.
 
-New posts start as drafts. Check them with `hugo server -D`, then clear **Draft** and check the date before publishing. Shortcodes stay in the Markdown body. Set `baseURL` in `hugo.toml` to your site URL.
+New posts start as drafts. Check them with `hugo server -D`, then clear **Draft** and check the date before publishing. The **Getting there** note in **Swimming before sunrise** uses the `note` shortcode. Keep its opening and closing tags around the text. Set `baseURL` in `hugo.toml` to your site URL.
 
 ## Build and deploy
 
 Run `hugo` and publish the contents of `public/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[Hugo setup guide](https://pagescms.org/docs/integrations/hugo/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[Hugo setup guide](https://pagescms.org/docs/integrations/hugo/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
