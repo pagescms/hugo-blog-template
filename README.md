@@ -30,4 +30,4 @@ New posts start as drafts. Check them with `hugo server -D`, then clear **Draft*
 
 Run `hugo` and publish the contents of `public/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[Hugo setup guide](https://pagescms.org/docs/integrations/hugo/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[Hugo setup guide](https://pagescms.org/docs/integrations/hugo/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
