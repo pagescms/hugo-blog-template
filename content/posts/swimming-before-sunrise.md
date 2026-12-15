@@ -15,6 +15,8 @@ We reached the water just before sunrise. By the time the first boat left the ha
 
 The walk back takes twenty minutes along the cliff. It is the best part of the morning, and the only part we never rush.
 
+{{< note >}}
 **Getting there**
 
 The first bus leaves at five. If you miss it, the path from the station takes about forty minutes.
+{{< /note >}}
